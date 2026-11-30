@@ -1,6 +1,6 @@
 import { View, Text, TouchableOpacity } from 'react-native'
-import { Task } from '../types/Task';
-import styles from '../CSS/styles';
+import { Task } from '../types/Task'
+import styles from '../CSS/styles'
 
 interface TodoRowProps {
     item: Task

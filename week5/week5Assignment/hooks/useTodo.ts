@@ -1,22 +1,22 @@
-import { useReducer } from "react";
-import { Task } from "../types/Task";
-import { todosReducer, initialState } from "../reducers/todoReducer";
-import { Alert } from "react-native";
+import { useReducer } from "react"
+import { Task } from "../types/Task"
+import { todosReducer, initialState } from "../reducers/todoReducer"
+import { Alert } from "react-native"
 
 export type UseTodoResult = {
-  todos: Task[];
-  addTodo: (todo: string) => void;
-  deleteTodo: (id: number) => void;
-  toggleTodo: (id: number) => void;
-  clearTodos: () => void;
-};
+  todos: Task[]
+  addTodo: (todo: string) => void
+  deleteTodo: (id: number) => void
+  toggleTodo: (id: number) => void
+  clearTodos: () => void
+}
 
 export function useTodo(): UseTodoResult {
-  const [todoState, changeTodoState] = useReducer(todosReducer, initialState);
+  const [todoState, changeTodoState] = useReducer(todosReducer, initialState)
 
   const addTodo = (text: string) => {
-    const trimInput = text.trim();
-    if (!trimInput) return;
+    const trimInput = text.trim()
+    if (!trimInput) return
 
     changeTodoState({
       type: "add",
@@ -25,8 +25,8 @@ export function useTodo(): UseTodoResult {
         text: trimInput,
         completed: 0,
       },
-    });
-  };
+    })
+  }
 
   const deleteTodo = (id: number) => changeTodoState({ type: "remove", id })
   const toggleTodo = (id: number) => changeTodoState({ type: "toggle", id })
@@ -41,12 +41,12 @@ export function useTodo(): UseTodoResult {
           text: "Clear",
           style: "destructive",
           onPress: () => {
-            changeTodoState({ type: "clear" });
+            changeTodoState({ type: "clear" })
           },
         },
       ],
-    );
-  };
+    )
+  }
 
     
 
@@ -57,5 +57,5 @@ export function useTodo(): UseTodoResult {
     deleteTodo,
     toggleTodo,
     clearTodos,
-  };
+  }
 }

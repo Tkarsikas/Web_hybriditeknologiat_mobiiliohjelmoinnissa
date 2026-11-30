@@ -1,9 +1,9 @@
 import { Task } from "../types/Task"
 
 export type TodoAction =
-    | {type: "add"; task: Task}
-    | {type: "remove"; id: number}
-    | {type: "toggle"; id: number}
+    | {type: "add", task: Task}
+    | {type: "remove", id: number}
+    | {type: "toggle", id: number}
     | {type: "clear"}
 
 export const initialState: Task[] = []
