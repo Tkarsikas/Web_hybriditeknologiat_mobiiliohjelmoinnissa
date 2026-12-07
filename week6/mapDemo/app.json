@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "mapDemo",
-    "slug": "mapDemo",
+    "name": "MapDemo",
+    "slug": "MapDemo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
