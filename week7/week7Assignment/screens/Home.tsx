@@ -21,6 +21,7 @@ export default function Home({navigation}:Props) {
 
   useLayoutEffect(() => {
     navigation.setOptions({
+        title: "Sää sijainnissasi",
       headerStyle: { backgroundColor: "red" },
       headerTitleStyle: { color: "#fff" },
       headerRight: () => (

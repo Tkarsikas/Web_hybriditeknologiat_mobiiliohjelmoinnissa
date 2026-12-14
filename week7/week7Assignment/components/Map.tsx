@@ -13,8 +13,8 @@ const Map = ({ region }: MapProps) => {
         latitude: region.latitude,
         longitude: region.longitude,
       }}
-      title="Your Location"
-      description="You are here"
+      title="Sijainti"
+      description="Olet tässä"
       pinColor="red"
     />
   </MapView>

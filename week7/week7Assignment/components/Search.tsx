@@ -11,7 +11,7 @@ export default function Search({ value, setValue, onSubmit }: Props) {
   return (
     <View style={styles.container}>
       <TextInput
-        placeholder="Search weather"
+        placeholder="Hae säätä paikkakunnista"
         value={value}
         onChangeText={setValue}
         onSubmitEditing={onSubmit}
